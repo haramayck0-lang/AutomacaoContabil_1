@@ -7,7 +7,7 @@ arquivos = os.listdir(pasta_dados)
 lista_dfs = []
 
 for arquivo in arquivos:
-    caminho = os.path.join(pasta_dados, aquivo)
+    caminho = os.path.join(pasta_dados, arquivo)
     df = pd.read_excel(caminho)
     lista_dfs.append(df)
 
